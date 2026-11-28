@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://achrafmarchige.github.io/kuwait-offers-landing/sitemap.xml
