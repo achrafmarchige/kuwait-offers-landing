@@ -30,6 +30,7 @@
       "applicationCategory": "ShoppingApplication",
       "inLanguage": ["ar", "en"],
       "image": "https://achrafmarchige.github.io/kuwait-offers-landing/app-logo.jpg",
+      "downloadUrl": "https://github.com/achrafmarchige/kuwait-offers-landing/releases/latest/download/Kuwait-Offers.apk",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KWD" },
       "author": { "@type": "Organization", "name": "Mondariz" }
     },
@@ -39,6 +40,7 @@
         { "@type": "Question", "name": "هل تطبيق عروض ولقطات الكويت مجاني؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم، التطبيق مجاني بالكامل ولا يحتاج إلى تسجيل حساب." } },
         { "@type": "Question", "name": "كم مرة يتم تحديث العروض؟", "acceptedAnswer": { "@type": "Answer", "text": "يتم تحديث المجلات والعروض يومياً بشكل تلقائي." } },
         { "@type": "Question", "name": "ما هي المتاجر المتوفرة في التطبيق؟", "acceptedAnswer": { "@type": "Answer", "text": "كارفور، لولو، سلطان سنتر، نستو، جراند هايبر، إكسايت، يوريكا، بست اليوسفي، إيكيا، أبيات، سيتي سنتر، أون كوست وصيدليات بوتس." } },
+        { "@type": "Question", "name": "هل التطبيق آمن؟ ولماذا يظهر تحذير عند التثبيت؟", "acceptedAnswer": { "@type": "Answer", "text": "التطبيق آمن ولا يحتاج إلى تسجيل حساب. يظهر تحذير Google Play Protect فقط لأن التطبيق يُحمَّل مباشرة وليس من متجر Google Play؛ اضغط «مزيد من التفاصيل» ثم «التثبيت على أي حال»." } },
         { "@type": "Question", "name": "هل التطبيق متوفر لأجهزة آيفون؟", "acceptedAnswer": { "@type": "Answer", "text": "حالياً التطبيق متوفر لأجهزة أندرويد فقط عبر ملف APK." } }
       ]
     }
@@ -106,6 +108,7 @@ section{padding:56px 0}
 .step{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:18px}
 .step-num{display:inline-block;background:var(--gold);color:#10231A;font-weight:900;font-size:.85rem;padding:3px 10px;border-radius:999px;margin-bottom:10px}
 .step p{font-size:.92rem}
+.note{background:rgba(244,180,0,.15);border:1px solid rgba(244,180,0,.55);border-radius:14px;padding:14px 18px;margin-bottom:26px;font-size:.92rem}
 footer{background:var(--dark);color:rgba(255,255,255,.82);padding:28px 0;text-align:center;font-size:.88rem}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero{padding:32px 0 46px}.nav-cta{display:none}}
 </style>
@@ -251,6 +254,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.82);padding:28px 0;text-al
       <details><summary data-i18n="q1">هل تطبيق عروض ولقطات الكويت مجاني؟</summary><p data-i18n="a1">نعم، التطبيق مجاني بالكامل ولا يحتاج إلى تسجيل حساب.</p></details>
       <details><summary data-i18n="q2">كم مرة يتم تحديث العروض؟</summary><p data-i18n="a2">يتم تحديث المجلات والعروض يومياً بشكل تلقائي.</p></details>
       <details><summary data-i18n="q3">ما هي المتاجر المتوفرة في التطبيق؟</summary><p data-i18n="a3">كارفور، لولو، سلطان سنتر، نستو، جراند هايبر، إكسايت، يوريكا، بست اليوسفي، إيكيا، أبيات، سيتي سنتر، أون كوست وصيدليات بوتس.</p></details>
+      <details><summary data-i18n="q5">هل التطبيق آمن؟ ولماذا يظهر تحذير عند التثبيت؟</summary><p data-i18n="a5">التطبيق آمن ولا يحتاج إلى تسجيل حساب. يظهر تحذير Google Play Protect فقط لأن التطبيق يُحمَّل مباشرة وليس من متجر Google Play؛ اضغط «مزيد من التفاصيل» ثم «التثبيت على أي حال».</p></details>
       <details><summary data-i18n="q4">هل التطبيق متوفر لأجهزة آيفون؟</summary><p data-i18n="a4">حالياً التطبيق متوفر لأجهزة أندرويد فقط عبر ملف APK.</p></details>
     </div>
   </div>
@@ -266,6 +270,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.82);padding:28px 0;text-al
         <div class="step"><div class="step-num" data-i18n="step2Num">الخطوة 2</div><p data-i18n="step2Text">افتح الملف من إشعارات التنزيل أو مجلد Downloads واسمح بالتثبيت من المتصفح إذا طُلب منك.</p></div>
         <div class="step"><div class="step-num" data-i18n="step3Num">الخطوة 3</div><p data-i18n="step3Text">افتح التطبيق وابدأ بتصفح أحدث عروض وتخفيضات الكويت فوراً.</p></div>
       </div>
+      <p class="note" data-i18n="playProtect">⚠️ إذا ظهرت لك رسالة تحذير من Google Play Protect أو «التثبيت من مصدر غير معروف»، فهذا أمر طبيعي لأن التطبيق يُحمَّل خارج متجر Google Play. اضغط «مزيد من التفاصيل» ثم «التثبيت على أي حال» (Install anyway)، أو فعّل «السماح من هذا المصدر» ثم ارجع للتثبيت.</p>
       <a href="https://github.com/achrafmarchige/kuwait-offers-landing/releases/latest/download/Kuwait-Offers.apk" class="btn-primary">
         <span>⬇️</span><span data-i18n="downloadApk2">تنزيل أحدث نسخة APK الآن</span>
       </a>
@@ -308,11 +313,13 @@ const translations = {
     q2:"كم مرة يتم تحديث العروض؟", a2:"يتم تحديث المجلات والعروض يومياً بشكل تلقائي.",
     q3:"ما هي المتاجر المتوفرة في التطبيق؟", a3:"كارفور، لولو، سلطان سنتر، نستو، جراند هايبر، إكسايت، يوريكا، بست اليوسفي، إيكيا، أبيات، سيتي سنتر، أون كوست وصيدليات بوتس.",
     q4:"هل التطبيق متوفر لأجهزة آيفون؟", a4:"حالياً التطبيق متوفر لأجهزة أندرويد فقط عبر ملف APK.",
+    q5:"هل التطبيق آمن؟ ولماذا يظهر تحذير عند التثبيت؟", a5:"التطبيق آمن ولا يحتاج إلى تسجيل حساب. يظهر تحذير Google Play Protect فقط لأن التطبيق يُحمَّل مباشرة وليس من متجر Google Play؛ اضغط «مزيد من التفاصيل» ثم «التثبيت على أي حال».",
     installTitle:"طريقة تثبيت التطبيق على أندرويد في ثوانٍ",
     installSub:"اتبع هذه الخطوات البسيطة بعد تحميل ملف APK:",
     step1Num:"الخطوة 1", step1Text:"اضغط على زر «تحميل التطبيق (Android APK)» وانتظر اكتمال تنزيل الملف.",
     step2Num:"الخطوة 2", step2Text:"افتح الملف من إشعارات التنزيل أو مجلد Downloads واسمح بالتثبيت من المتصفح إذا طُلب منك.",
     step3Num:"الخطوة 3", step3Text:"افتح التطبيق وابدأ بتصفح أحدث عروض وتخفيضات الكويت فوراً.",
+    playProtect:"⚠️ إذا ظهرت لك رسالة تحذير من Google Play Protect أو «التثبيت من مصدر غير معروف»، فهذا أمر طبيعي لأن التطبيق يُحمَّل خارج متجر Google Play. اضغط «مزيد من التفاصيل» ثم «التثبيت على أي حال» (Install anyway)، أو فعّل «السماح من هذا المصدر» ثم ارجع للتثبيت.",
     footerCopy:"© 2026 عروض ولقطات الكويت (Kuwait Offers & Deals) — جميع الحقوق محفوظة.",
     footerNote:"تنويه: يعرض التطبيق النشرات والعروض الترويجية المتاحة للعامة؛ جميع الشعارات والعلامات التجارية مملوكة لأصحابها."
   },
@@ -341,11 +348,13 @@ const translations = {
     q2:"How often are the offers updated?", a2:"Flyers and offers are updated automatically every day.",
     q3:"Which stores are available in the app?", a3:"Carrefour, Lulu, Sultan Center, Nesto, Grand Hyper, Xcite, Eureka, Best Al-Yousifi, IKEA, Abyat, City Centre, Oncost and Boots.",
     q4:"Is the app available on iPhone?", a4:"Currently the app is available for Android only, via APK file.",
+    q5:"Is the app safe? Why do I see a warning when installing?", a5:"The app is safe and needs no account. Google Play Protect shows a warning only because the app is downloaded directly, not from Google Play; tap «More details» then «Install anyway».",
     installTitle:"Install on Android in Seconds",
     installSub:"Follow these quick steps after downloading the APK file:",
     step1Num:"Step 1", step1Text:"Tap «Download App (Android APK)» and wait for the download to finish.",
     step2Num:"Step 2", step2Text:"Open the file from your Downloads folder or notification bar and allow install if prompted.",
     step3Num:"Step 3", step3Text:"Launch the app and start browsing fresh Kuwait deals right away.",
+    playProtect:"⚠️ If you see a Google Play Protect warning or an «unknown source» prompt, that is normal because the app is downloaded outside Google Play. Tap «More details» then «Install anyway», or enable «Allow from this source» and go back to install.",
     footerCopy:"© 2026 Kuwait Offers & Deals (عروض ولقطات الكويت) — All rights reserved.",
     footerNote:"Disclaimer: Displays publicly available promotional flyers; all store logos and trademarks belong to their respective owners."
   }
