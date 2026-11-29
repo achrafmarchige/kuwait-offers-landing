@@ -56,8 +56,8 @@
 <style>
 :root{--dark:#004722;--primary:#007A3D;--light:#169B56;--mint:#E8F5EE;--gold:#F4B400;--bg:#F3F8F5;--text:#10231A;--muted:#4C6358;--border:#D7E6DE}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Cairo','Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Cairo','Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden;width:100%}
 body[dir="ltr"]{font-family:'Plus Jakarta Sans','Cairo',sans-serif}
 .container{width:100%;max-width:1140px;margin:0 auto;padding:0 20px}
 header{position:sticky;top:0;z-index:50;background:rgba(0,71,34,.96);backdrop-filter:blur(10px);border-bottom:1px solid rgba(244,180,0,.25)}
@@ -77,9 +77,9 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,71,34,.96);backdrop-fi
 .hero h1 span{color:var(--gold)}
 .hero p{font-size:1.05rem;color:rgba(255,255,255,.92);margin-bottom:24px;max-width:560px}
 .hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
-.btn-primary{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#0E2017;text-decoration:none;font-weight:800;padding:14px 24px;border-radius:14px;box-shadow:0 12px 24px rgba(0,0,0,.22);transition:transform .2s}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;background:var(--gold);color:#0E2017;text-decoration:none;font-weight:800;padding:14px 24px;border-radius:14px;box-shadow:0 12px 24px rgba(0,0,0,.22);transition:transform .2s}
 .btn-primary:hover{transform:translateY(-2px)}
-.btn-secondary{display:inline-flex;align-items:center;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);text-decoration:none;font-weight:700;padding:14px 20px;border-radius:14px}
+.btn-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);text-decoration:none;font-weight:700;padding:14px 20px;border-radius:14px}
 .hero-meta{display:flex;flex-wrap:wrap;gap:18px;font-size:.88rem;color:rgba(255,255,255,.88)}
 .hero-visual{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:10px;box-shadow:0 24px 50px rgba(0,0,0,.32)}
 .hero-visual img{width:100%;height:auto;display:block;border-radius:16px}
@@ -110,7 +110,8 @@ section{padding:56px 0}
 .step p{font-size:.92rem}
 .note{background:rgba(244,180,0,.15);border:1px solid rgba(244,180,0,.55);border-radius:14px;padding:14px 18px;margin-bottom:26px;font-size:.92rem}
 footer{background:var(--dark);color:rgba(255,255,255,.82);padding:28px 0;text-align:center;font-size:.88rem}
-@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero{padding:32px 0 46px}.nav-cta{display:none}}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr;gap:24px}.hero{padding:36px 0 50px}.nav-cta{display:none}}
+@media(max-width:540px){.container{padding:0 16px}.nav-inner{min-height:62px}.brand img{width:38px;height:38px}.brand-title{font-size:.95rem}.hero-buttons{flex-direction:column}.hero-buttons a,.install-box .btn-primary{width:100%}.stores-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.features-grid{grid-template-columns:1fr}.install-box{padding:24px 18px;border-radius:18px}section{padding:40px 0}}
 </style>
 </head>
 <body dir="rtl">
@@ -227,14 +228,19 @@ footer{background:var(--dark);color:rgba(255,255,255,.82);padding:28px 0;text-al
     </div>
     <div class="features-grid">
       <div class="feature-card">
-        <div class="feature-icon">🔍</div>
-        <h3 data-i18n="f1Title">تكبير واضح للصفحات</h3>
-        <p data-i18n="f1Desc">قرّب الأسعار والتفاصيل داخل أي مجلة بسلاسة لقراءة كل عرض بوضوح.</p>
+        <div class="feature-icon">🔎</div>
+        <h3 data-i18n="f4Title">بحث ذكي بالعربية والإنجليزية</h3>
+        <p data-i18n="f4Desc">ابحث باسم المتجر أو السلعة مع دعم المرادفات وأزرار البحث السريع (كرسي، تلفزيون، ثلاجة...).</p>
       </div>
       <div class="feature-card">
-        <div class="feature-icon">❤️</div>
-        <h3 data-i18n="f2Title">قائمة المفضلة والمشاركة</h3>
-        <p data-i18n="f2Desc">احفظ المجلات المفضلة للرجوع إليها وقت الشراء أو شاركها مع العائلة والأصدقاء.</p>
+        <div class="feature-icon">🔍</div>
+        <h3 data-i18n="f1Title">تكبير فائق الوضوح وتصفح مستقر</h3>
+        <p data-i18n="f1Desc">تحميل متوازن وسريع للصفحات مع دقة كاملة عند التكبير لقراءة أدق الأسعار والتفاصيل دون تقطيع.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⏳</div>
+        <h3 data-i18n="f2Title">ترتيب ذكي حسب قرب الانتهاء</h3>
+        <p data-i18n="f2Desc">عرض الفلايرات الأقرب للانتهاء أولاً مع أيقونة شعار المتجر والمفضلة والمشاركة السريعة.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🌐</div>
@@ -305,9 +311,10 @@ const translations = {
     sCity:"سيتي سنتر", sOncost:"أون كوست", sBoots:"صيدليات بوتس",
     featTitle:"لماذا يختار المتسوقون تطبيق عروض الكويت؟",
     featDesc:"تجربة سريعة وخفيفة مصممة لتوفير وقتك ومالك في كل جولة تسوق.",
-    f1Title:"تكبير واضح للصفحات", f1Desc:"قرّب الأسعار والتفاصيل داخل أي مجلة بسلاسة لقراءة كل عرض بوضوح.",
-    f2Title:"قائمة المفضلة والمشاركة", f2Desc:"احفظ المجلات المفضلة للرجوع إليها وقت الشراء أو شاركها مع العائلة والأصدقاء.",
+    f1Title:"تكبير فائق الوضوح وتصفح مستقر", f1Desc:"تحميل متوازن وسريع للصفحات مع دقة كاملة عند التكبير لقراءة أدق الأسعار والتفاصيل دون تقطيع.",
+    f2Title:"ترتيب ذكي حسب قرب الانتهاء", f2Desc:"عرض الفلايرات الأقرب للانتهاء أولاً مع أيقونة شعار المتجر والمفضلة والمشاركة السريعة.",
     f3Title:"العربية والإنجليزية + وضع ليلي", f3Desc:"بدّل اللغة بضغطة واحدة وفعّل الوضع الليلي المريح للعين في أي وقت.",
+    f4Title:"بحث ذكي بالعربية والإنجليزية", f4Desc:"ابحث باسم المتجر أو السلعة مع دعم المرادفات وأزرار البحث السريع (كرسي، تلفزيون، ثلاجة...).",
     faqTitle:"الأسئلة الشائعة",
     q1:"هل تطبيق عروض ولقطات الكويت مجاني؟", a1:"نعم، التطبيق مجاني بالكامل ولا يحتاج إلى تسجيل حساب.",
     q2:"كم مرة يتم تحديث العروض؟", a2:"يتم تحديث المجلات والعروض يومياً بشكل تلقائي.",
@@ -340,9 +347,10 @@ const translations = {
     sCity:"City Centre", sOncost:"Oncost", sBoots:"Boots Kuwait",
     featTitle:"Why Shoppers Choose Kuwait Offers",
     featDesc:"Fast, lightweight, and built to help you save time and money on every trip.",
-    f1Title:"Crisp Page Zoom", f1Desc:"Pinch and zoom into flyer pages smoothly to inspect prices and product details.",
-    f2Title:"Favorites & Easy Sharing", f2Desc:"Bookmark catalogs for shopping day or share deals with family and friends.",
+    f1Title:"Crisp HD Zoom & Smooth Loading", f1Desc:"Fast balanced page loading with full-resolution zoom so every small price and detail stays sharp.",
+    f2Title:"Ending-Soonest Sort & Store Icons", f2Desc:"See catalogs ending soonest first with clear store logo badges, favorites, and instant sharing.",
     f3Title:"Bilingual + Dark Mode", f3Desc:"Switch between Arabic and English anytime and toggle Dark Mode for comfortable reading.",
+    f4Title:"Smart Bilingual Search & Synonyms", f4Desc:"Search stores or items in Arabic & English with product synonyms and quick search chips.",
     faqTitle:"Frequently Asked Questions",
     q1:"Is the Kuwait Offers app free?", a1:"Yes, the app is 100% free and requires no account.",
     q2:"How often are the offers updated?", a2:"Flyers and offers are updated automatically every day.",
